@@ -12,7 +12,7 @@ export default function Footer() {
               Ludo333 is a Pakistan-focused ludo and casual gaming APK with JazzCash & EasyPaisa wallet support. Play responsibly—winnings are never guaranteed.
             </p>
             <div className="flex space-x-4">
-              <a href="https://www.facebook.com/share/1BzcSyaXZo/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <a href="https://www.facebook.com/share/1AmwgkSNUZ/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                 <svg className="w-5 h-5 text-gray-400 hover:text-accent transition-colors" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M18.77,7.46H14.5v-1.9c0-0.9,0.6-1.1,1-1.1h3V0.13H14.5c-4.1,0-5,2.9-5,4.8v2.5H6v4.5h3.5V22h5V11.96h3.35L18.77,7.46z" />
                 </svg>

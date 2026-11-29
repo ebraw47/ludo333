@@ -131,7 +131,7 @@ export default function AboutPage() {
                 "name": "Pakistan"
               },
               "sameAs": [
-                "https://www.facebook.com/share/1BzcSyaXZo/?mibextid=wwXIfr",
+                "https://www.facebook.com/share/1AmwgkSNUZ/?mibextid=wwXIfr",
                 "https://ludo333.org.pk"
               ]
             },
