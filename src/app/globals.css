@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 18, 21, 58;
+  --background-end-rgb: 14, 16, 42;
+  --color-primary: #12153A;
+  --color-secondary: #1A1F55;
+  --color-accent: #FFC933;
+  --color-card: #242B68;
+  --color-cta: #FF8A45;
+  --color-cta-icon: #FF5C2B;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: #12153A;
+  background-image:
+    radial-gradient(900px 420px at 12% -8%, rgba(88, 110, 255, 0.18), transparent 55%),
+    radial-gradient(700px 360px at 100% 0%, rgba(255, 201, 51, 0.08), transparent 50%),
+    linear-gradient(180deg, rgba(18, 21, 58, 0.92), rgba(14, 16, 42, 0.96));
+  background-size: auto, auto, auto;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-attachment: fixed, fixed, fixed;
+  background-position: center top, right top, center;
+}
+
+/* Prevent CLS by ensuring images don't shift layout */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Footer: contain layout to reduce CLS from reflow */
+footer {
+  contain: layout;
+}
+
+/* Prevent font-related layout shifts */
+* {
+  font-family: inherit;
+}
+
+.download-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+}
+
+.download-btn:hover .download-icon {
+  animation: bounce 0.5s ease infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.stat-card {
+  background: rgba(36, 43, 104, 0.92);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 201, 51, 0.12);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(88, 110, 255, 0.22);
+}
+
+/* Prevent layout shift by ensuring content takes up space */
+.stars-bg {
+  pointer-events: none;
+}
