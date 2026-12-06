@@ -264,7 +264,7 @@ export default function Home() {
                 display: "block",
               }}
             >
-              <Link href="/" className="text-accent hover:underline">
+              <Link href="/" className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]">
                 Ludo333
               </Link>{" "}
               Game APK is an Android gaming platform with Hot, Mini Games, Slot
@@ -479,7 +479,7 @@ export default function Home() {
                   href={DOWNLOAD_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-accent hover:underline font-semibold"
+                  className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933] font-semibold"
                 >
                   the official download button
                 </a>{" "}
@@ -593,14 +593,14 @@ export default function Home() {
             Need a longer walkthrough? Visit the{" "}
             <Link
               href="/download-ludo333"
-              className="text-accent hover:underline"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
             >
               dedicated download page
             </Link>{" "}
             or read{" "}
             <Link
               href="/blog/how-to-download-install-ludo333-apk"
-              className="text-accent hover:underline"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
             >
               how to download and install Ludo333 APK
             </Link>
@@ -686,7 +686,7 @@ export default function Home() {
             For a deeper account walkthrough, read the{" "}
             <Link
               href="/blog/ludo333-registration-login-guide"
-              className="text-accent hover:underline"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
             >
               registration and login guide
             </Link>
@@ -730,14 +730,14 @@ export default function Home() {
               Full deposit details live on the{" "}
               <Link
                 href="/deposit-money-in-ludo333"
-                className="text-accent hover:underline"
+                className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
               >
                 deposit money guide
               </Link>{" "}
               and the{" "}
               <Link
                 href="/blog/ludo333-jazzcash-easypaisa-guide"
-                className="text-accent hover:underline"
+                className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
               >
                 JazzCash &amp; EasyPaisa guide
               </Link>
@@ -759,7 +759,7 @@ export default function Home() {
               See limits, binding tips and cash-out checks on the{" "}
               <Link
                 href="/withdraw-money-from-ludo333"
-                className="text-accent hover:underline"
+                className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
               >
                 withdrawal guide
               </Link>
@@ -847,7 +847,7 @@ export default function Home() {
             For a fuller checklist, read{" "}
             <Link
               href="/blog/is-ludo333-safe-pakistan"
-              className="text-accent hover:underline"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
             >
               Is Ludo333 safe in Pakistan?
             </Link>
@@ -876,7 +876,7 @@ export default function Home() {
               </h3>
               <p className="text-gray-300">
                 For guide feedback on ludo333.org.pk, open the{" "}
-                <Link href="/contact-us" className="text-accent hover:underline">
+                <Link href="/contact-us" className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]">
                   contact page
                 </Link>
                 .

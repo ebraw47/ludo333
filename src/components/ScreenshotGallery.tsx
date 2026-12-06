@@ -145,20 +145,31 @@ export default function ScreenshotGallery({
             </svg>
           </button>
 
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
+          <div
+            className="mt-6 flex flex-wrap items-center justify-center gap-1"
+            role="tablist"
+            aria-label="Screenshot slides"
+          >
             {shots.map((item, i) => (
               <button
                 key={item.src}
                 type="button"
+                role="tab"
                 aria-label={`Show ${item.title}`}
-                aria-current={i === index}
+                aria-selected={i === index}
+                aria-current={i === index ? "true" : undefined}
                 onClick={() => goTo(i)}
-                className={`h-2.5 rounded-full transition-all ${
-                  i === index
-                    ? "w-8 bg-[#FFC933]"
-                    : "w-2.5 bg-gray-600 hover:bg-gray-400"
-                }`}
-              />
+                className="flex h-11 w-11 items-center justify-center rounded-full"
+              >
+                <span
+                  aria-hidden="true"
+                  className={`block h-2.5 rounded-full transition-all ${
+                    i === index
+                      ? "w-8 bg-[#FFC933]"
+                      : "w-2.5 bg-gray-500 hover:bg-gray-300"
+                  }`}
+                />
+              </button>
             ))}
           </div>
 
