@@ -5,10 +5,13 @@ import Script from "next/script";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
+  // Fewer files = less font CLS; optional avoids late-swap reflow in Lighthouse.
+  weight: ["400", "700"],
+  display: "optional",
   variable: "--font-poppins",
   preload: true,
+  adjustFontFallback: true,
+  fallback: ["system-ui", "Segoe UI", "Arial", "sans-serif"],
 });
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";

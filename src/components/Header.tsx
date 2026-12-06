@@ -32,8 +32,8 @@ export default function Header() {
             <Image
               src="/screens/header-try-mark.webp"
               alt="Ludo333 Logo"
-              width={56}
-              height={56}
+              fill
+              sizes="56px"
               className="object-cover"
               priority={true}
               fetchPriority="high"

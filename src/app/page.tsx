@@ -327,19 +327,21 @@ export default function Home() {
               itemProp="url"
               content="https://ludo333.org.pk/screens/ludo333-game-homepage-logo.webp"
             />
-            <Image
-              src="/screens/ludo333-game-homepage-logo.webp"
-              alt="Ludo333 game homepage logo"
-              title="ludo333-game-homepage-logo"
-              width={1024}
-              height={1024}
-              className="object-contain drop-shadow-2xl w-[280px] h-[280px] md:w-[360px] md:h-[360px] rounded-2xl"
-              priority
-              fetchPriority="high"
-              quality={90}
-              sizes="(max-width: 768px) 280px, 360px"
-              itemProp="image"
-            />
+            <div className="relative h-[280px] w-[280px] shrink-0 md:h-[360px] md:w-[360px]">
+              <Image
+                src="/screens/ludo333-game-homepage-logo.webp"
+                alt="Ludo333 game homepage logo"
+                title="ludo333-game-homepage-logo"
+                width={1024}
+                height={1024}
+                className="h-full w-full rounded-2xl object-contain drop-shadow-2xl"
+                priority
+                fetchPriority="high"
+                quality={90}
+                sizes="(max-width: 768px) 280px, 360px"
+                itemProp="image"
+              />
+            </div>
             <figcaption className="sr-only">
               Ludo333 game homepage logo used on ludo333.org.pk
             </figcaption>

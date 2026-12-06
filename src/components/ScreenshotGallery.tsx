@@ -60,7 +60,7 @@ export default function ScreenshotGallery({
               aria-hidden={i !== index}
             >
               <div className="mx-auto w-full max-w-[280px] md:max-w-[300px]">
-                <div className="relative rounded-[3rem] border-[7px] border-[#2A2420] bg-[#090807] p-[6px] shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35">
+                <div className="relative min-h-[460px] rounded-[3rem] border-[7px] border-[#2A2420] bg-[#090807] p-[6px] shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35 md:min-h-[500px]">
                   <span
                     aria-hidden="true"
                     className="absolute -left-[10px] top-28 h-14 w-[5px] rounded-l bg-[#40372F]"
