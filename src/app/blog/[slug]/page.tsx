@@ -10,6 +10,8 @@ import {
   type BlogInternalLink,
 } from "@/content/blog-posts";
 
+export const dynamicParams = false;
+
 type Props = {
   params: Promise<{ slug: string }>;
 };
@@ -74,7 +76,7 @@ function renderInternalLinks(
 
     nodes.push(
       <Link
-        key={`${nextLink.href}-${nextLink.index}`}
+        key={`blog-internal-${nextLink.index}`}
         href={nextLink.href}
         className="font-semibold text-accent hover:underline"
       >
@@ -97,7 +99,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getBlogPost(slug);
 
   if (!post) {
-    return {};
+    notFound();
   }
 
   const url = `https://ludo333.org.pk/blog/${post.slug}`;
@@ -185,7 +187,7 @@ export default async function BlogPostPage({ params }: Props) {
         articleBody={articleBody}
       />
 
-      <main className="container mx-auto px-4 py-12">
+      <div className="container mx-auto px-4 py-12">
         <nav aria-label="Breadcrumb" className="mb-6 text-sm text-gray-400">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
@@ -326,7 +328,7 @@ export default async function BlogPostPage({ params }: Props) {
             ))}
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }
