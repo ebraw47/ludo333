@@ -118,13 +118,13 @@ export default function ThreeRRGameForPCPage() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
             <span className="text-[#FFC933]">Ludo333 on PC</span>
             <br />
-            <span className="text-white">Windows Setup Guide</span>
+            <span className="text-white"> Windows Setup Guide</span>
           </h1>
           <h2 className="text-2xl md:text-3xl font-semibold text-gray-300 mb-6">
             Run the official APK through an Android emulator
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto">
-            <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> ships as an Android APK, not a native Windows installer. Pakistani players who prefer a monitor, mouse or longer sessions can still access the same lobby—slots, card tables, fishing rooms and wallet tools—by loading the official file inside BlueStacks, LDPlayer or Nox. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the APK</a> from ludo333.org.pk first, then follow the emulator steps below.
+            <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> ships as an Android APK, not a native Windows installer. Pakistani players who prefer a monitor, mouse or longer sessions can still access the same lobby—Hot, Mini Games, Slot, Poker and wallet tools—by loading the official file inside BlueStacks, LDPlayer or Nox. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the APK</a> from ludo333.org.pk first, then follow the emulator steps below.
           </p>
         </div>
 

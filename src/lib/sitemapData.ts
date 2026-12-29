@@ -1,7 +1,7 @@
 import { BLOG_POSTS } from "@/content/blog-posts";
 
 export const SITE_URL = "https://ludo333.org.pk";
-const LAST_MODIFIED = "2026-11-29";
+const LAST_MODIFIED = "2026-12-23";
 
 export type SitemapImage = {
   path: string;
@@ -96,6 +96,32 @@ const corePages: SitemapPage[] = [
         path: "/ludo333-pakistan.webp",
         title: "Download Ludo333 APK",
         caption: "Ludo333 home lobby after installing the Android APK",
+      },
+    ],
+  },
+  {
+    path: "/ludo333-register",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: [
+      {
+        path: "/screens/register.webp",
+        title: "Ludo333 register",
+        caption: "Ludo333 registration screen for Pakistani account signup",
+      },
+    ],
+  },
+  {
+    path: "/ludo333-login",
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly",
+    priority: 0.9,
+    images: [
+      {
+        path: "/screens/login.webp",
+        title: "Ludo333 login",
+        caption: "Ludo333 login screen with Pakistan +92 mobile sign-in",
       },
     ],
   },

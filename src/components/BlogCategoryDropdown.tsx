@@ -7,7 +7,9 @@ const BlogCategoryDropdown = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const categories = [
-    { name: 'Account & Login', href: '/blog/ludo333-registration-login-guide' },
+    { name: 'Register', href: '/ludo333-register' },
+    { name: 'Login', href: '/ludo333-login' },
+    { name: 'Account Security', href: '/blog/ludo333-registration-login-guide' },
     { name: 'Download & Install', href: '/blog/how-to-download-install-ludo333-apk' },
     { name: 'Safety', href: '/blog/is-ludo333-safe-pakistan' },
     { name: 'JazzCash & EasyPaisa', href: '/blog/ludo333-jazzcash-easypaisa-guide' },

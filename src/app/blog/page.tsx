@@ -55,7 +55,7 @@ function formatDate(iso: string) {
 
 export default function BlogPage() {
   return (
-    <main className="container mx-auto px-4 py-12">
+    <div className="container mx-auto px-4 py-12">
       <nav aria-label="Breadcrumb" className="mb-6 text-sm text-gray-400">
         <ol className="flex items-center gap-2">
           <li>
@@ -123,6 +123,6 @@ export default function BlogPage() {
           </article>
         ))}
       </div>
-    </main>
+    </div>
   );
 }

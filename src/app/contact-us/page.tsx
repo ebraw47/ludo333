@@ -1,21 +1,22 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ContactForm from '@/components/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'Contact Us - Ludo333 | Get Help & Support',
-  description: 'Contact Ludo333 support team for help with the app, content, privacy policy, and more. We are here to assist you.',
+  title: { absolute: 'Contact the Ludo333 Guide Team' },
+  description: 'Contact the ludo333.org.pk guide team about download pages, content corrections, privacy questions, and website issues.',
   keywords: 'contact Ludo333, Ludo333 support, Ludo333 email, customer support, help Ludo333',
   openGraph: {
-    title: 'Contact Us - Ludo333',
-    description: 'Get in touch with Ludo333 support team for any queries or assistance.',
+    title: 'Contact the Ludo333 Guide Team',
+    description: 'Email the ludo333.org.pk guide team about pages, corrections, and privacy questions.',
     url: 'https://ludo333.org.pk/contact-us',
     siteName: 'Ludo333',
     type: 'website',
   },
   twitter: {
     card: 'summary',
-    title: 'Contact Us - Ludo333',
-    description: 'Get in touch with Ludo333 support team for any queries or assistance.',
+    title: 'Contact the Ludo333 Guide Team',
+    description: 'Email the ludo333.org.pk guide team about pages, corrections, and privacy questions.',
   },
   alternates: {
     canonical: 'https://ludo333.org.pk/contact-us',
@@ -33,15 +34,15 @@ export default function Contact() {
         <div className="max-w-4xl mx-auto">
           {/* Hero Section */}
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Contact Us</h1>
-            <p className="text-lg text-gray-400">We're here to help you!</p>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Contact the Ludo333 Guide Team</h1>
+            <p className="text-lg text-gray-400">Guide questions, corrections, and website issues</p>
           </div>
           
           {/* Main Content */}
           <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12 mb-8">
             <div className="prose prose-lg max-w-none">
               <p className="text-lg text-gray-300 leading-relaxed mb-8">
-                Welcome to the Contact Us page of this site. Here, we will share the source to contact us. Feel free to contact us if you are facing any problems regarding our site, such as <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> APP related content or <Link href="/about-us" className="text-accent hover:text-accent font-semibold">About us</Link>, <Link href="/privacy" className="text-accent hover:text-accent font-semibold">privacy policy</Link>, etc.
+                Use this page for questions about the <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> guides on ludo333.org.pk, including download steps, broken pages, or corrections. For account, OTP, deposit, or withdrawal problems inside the app, use Ludo333 in-app support. We cannot reset passwords or release wallet funds from this website. Read the <Link href="/about-us" className="text-accent hover:underline font-semibold">About Us</Link> page and <Link href="/privacy" className="text-accent hover:underline font-semibold">privacy policy</Link> before you send personal details.
               </p>
 
               {/* Email Contact Section */}
@@ -69,6 +70,10 @@ export default function Contact() {
             </div>
           </div>
 
+          <div className="mb-8">
+            <ContactForm />
+          </div>
+
           {/* Additional Help Section */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-secondary rounded-xl shadow-lg p-6 text-center hover:shadow-2xl transition-shadow duration-300">
@@ -77,8 +82,8 @@ export default function Contact() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
                 </svg>
               </div>
-              <h3 className="text-xl font-bold mb-2 text-white">App Information</h3>
-              <p className="text-gray-400 mb-4">Need help with the Ludo333 app?</p>
+              <h3 className="text-xl font-bold mb-2 text-white">Guide Information</h3>
+              <p className="text-gray-400 mb-4">Need download, register, or wallet steps?</p>
               <Link href="/" className="text-accent hover:text-accent font-semibold">
                 Learn More →
               </Link>
@@ -104,7 +109,7 @@ export default function Contact() {
                 </svg>
               </div>
               <h3 className="text-xl font-bold mb-2 text-white">About Us</h3>
-              <p className="text-gray-400 mb-4">Learn more about our platform</p>
+              <p className="text-gray-400 mb-4">Learn who publishes this guide</p>
               <Link href="/about-us" className="text-accent hover:text-accent font-semibold">
                 About Us →
               </Link>

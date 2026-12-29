@@ -8,12 +8,12 @@ import MobileNavigation from './MobileNavigation';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/download-ludo333', label: 'Download' },
+  { href: '/ludo333-register', label: 'Register' },
+  { href: '/ludo333-login', label: 'Login' },
   { href: '/deposit-money-in-ludo333', label: 'Deposit' },
   { href: '/withdraw-money-from-ludo333', label: 'Withdraw' },
-  { href: '/ludo333-for-pc', label: 'PC Version' },
-  { href: '/about-us', label: 'About Us' },
+  { href: '/ludo333-for-pc', label: 'PC' },
   { href: '/blog', label: 'Blog' },
-  { href: '/contact-us', label: 'Contact Us' },
 ];
 
 export default function Header() {
@@ -45,7 +45,7 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="hidden md:flex space-x-8">
+        <nav className="hidden md:flex space-x-4 lg:space-x-6">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}

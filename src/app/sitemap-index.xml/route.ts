@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { SITE_URL } from "@/lib/sitemapData";
 
 export function GET() {
-  const lastModified = "2026-11-29";
+  const lastModified = "2026-12-23";
   // Child sitemaps listed for Search Console submission under /sitemap-index.xml
   // Only list real urlset sitemaps — never another sitemap index (incl. self).
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

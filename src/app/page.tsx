@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     template: "%s | Ludo333",
   },
   description: HOME_META.description,
+  alternates: {
+    canonical: "https://ludo333.org.pk",
+  },
   keywords: [
     "ludo333",
     "Ludo333 game",
@@ -246,13 +249,14 @@ export default function Home() {
           <div className="md:w-1/2 space-y-6">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold">
-                <span className="text-white">Ludo333</span>
+                <span className="text-white">Ludo333 APK Download </span>
+                <span className="text-[#FFC933]">Pakistan 2026</span>
               </h1>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold">
                 <span className="text-[#FFC933]">
-                  Top Earning Game in Pakistan 2026
+                  Official V1.1.3 for Android
                 </span>{" "}
-                <span className="text-white">— Download APK V1.1.3</span>
+                <span className="text-white">— Register, Login, and Play</span>
               </h2>
             </div>
 
@@ -685,12 +689,26 @@ export default function Home() {
             </div>
           </div>
           <p className="text-gray-300 mt-6">
-            For a deeper account walkthrough, read the{" "}
+            Use the dedicated{" "}
+            <Link
+              href="/ludo333-register"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
+            >
+              Ludo333 register
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/ludo333-login"
+              className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
+            >
+              Ludo333 login
+            </Link>{" "}
+            pages for full steps, or read the{" "}
             <Link
               href="/blog/ludo333-registration-login-guide"
               className="text-accent underline underline-offset-2 decoration-[#FFC933]/70 hover:decoration-[#FFC933]"
             >
-              registration and login guide
+              account security guide
             </Link>
             .
           </p>

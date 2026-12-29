@@ -32,11 +32,13 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Account Guide",
     readTime: "7 min read",
     published: "2026-11-29",
-    modified: "2026-11-29",
+    modified: "2026-12-23",
     summary:
       "A practical account setup guide covering registration, password security, verification, login recovery, and common mistakes on Ludo333.",
     internalLinks: [
       { phrase: "main download page", href: "/download-ludo333" },
+      { phrase: "Ludo333 register page", href: "/ludo333-register" },
+      { phrase: "Ludo333 login page", href: "/ludo333-login" },
       { phrase: "withdrawal review", href: "/withdraw-money-from-ludo333" },
       { phrase: "wallet features", href: "/deposit-money-in-ludo333" },
       {
@@ -61,7 +63,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How to register a Ludo333 account",
         paragraphs: [
-          "Open Ludo333 and choose Register or Sign Up. Enter the information requested by the current version, create a strong password, and complete any verification step shown on screen. If an invitation code is optional, enter one only when it belongs to a person you know.",
+          "Open Ludo333 and choose Register or Sign Up. Enter the information requested by the current version, create a strong password, and complete any verification step shown on screen. If an invitation code is optional, enter one only when it belongs to a person you know. The dedicated Ludo333 register page walks through phone, email, and account-ID signup in more detail.",
           "Review every field once more before submitting. A wrong digit in a phone number or email can block recovery later even if the first screen appears to continue.",
         ],
         bullets: [
@@ -75,7 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "How to log in safely",
         paragraphs: [
-          "Return to Login and use the same credentials created during registration. Avoid saving the password on a shared phone. If the app offers a security center, review unknown sessions and remove devices you no longer use.",
+          "Return to Login and use the same credentials created during registration. Avoid saving the password on a shared phone. If the app offers a security center, review unknown sessions and remove devices you no longer use. The dedicated Ludo333 login page covers +92 sign-in and password recovery.",
           "A legitimate support agent should not ask for your password or one-time code. Treat any message requesting an OTP as suspicious, even when the sender uses the Ludo333 name.",
         ],
       },
@@ -115,14 +117,14 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Download Guide",
     readTime: "6 min read",
     published: "2026-11-29",
-    modified: "2026-11-29",
+    modified: "2026-12-23",
     summary:
       "A practical install walkthrough for Ludo333 V1.1.3 covering trusted sources, Android permissions, and post-install checks.",
     internalLinks: [
       { phrase: "dedicated download page", href: "/download-ludo333" },
       {
         phrase: "create your account",
-        href: "/blog/ludo333-registration-login-guide",
+        href: "/ludo333-register",
       },
       { phrase: "PC or emulator path", href: "/ludo333-for-pc" },
       { phrase: "safety checks", href: "/blog/is-ludo333-safe-pakistan" },
@@ -329,6 +331,12 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ];
 
+export const BLOG_SLUGS = BLOG_POSTS.map((post) => post.slug);
+
 export function getBlogPost(slug: string) {
   return BLOG_POSTS.find((post) => post.slug === slug);
+}
+
+export function isBlogSlug(slug: string) {
+  return BLOG_SLUGS.includes(slug);
 }

@@ -42,7 +42,7 @@ export default function DepositMoneyPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-3xl md:text-5xl font-bold text-white mb-6">
-              Top Up Your Ludo333 Wallet in Pakistan
+              Deposit Money in Ludo333 Pakistan
             </h1>
             <p className="text-lg md:text-xl text-gray-300 mb-8">
               Online, Transfer &amp; Crypto deposits with JazzCash, EasyPaisa, Raast QR and USDT

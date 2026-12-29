@@ -8,7 +8,7 @@ const SITE = 'https://ludo333.org.pk';
 export const metadata: Metadata = {
   title: 'Download Ludo333 APK v1.1.3 Free for Android Pakistan 2026',
   description:
-    'Get the official Ludo333 APK for Android in Pakistan. 26MB file, Android 5.0+, JazzCash & EasyPaisa wallet support, ludo tables and arcade lobby. Rated 3.6/5 (356 votes).',
+    'Get the official Ludo333 APK for Android in Pakistan. 26MB file, Android 5.0+, JazzCash & EasyPaisa wallet support, and a Hot, Mini Games, Slot and Poker lobby. Rated 3.6/5 (356 votes).',
   keywords: [
     'Download Ludo333',
     'Ludo333 APK download',
@@ -81,7 +81,7 @@ export default function DownloadPage() {
     },
     datePublished: '2026-07-01',
     description:
-      'Official Ludo333 APK for Android in Pakistan. JazzCash and EasyPaisa wallet support, ludo boards, cards and casual lobby games.',
+      'Official Ludo333 APK for Android in Pakistan. JazzCash and EasyPaisa wallet support with Hot, Mini Games, Slot and Poker categories.',
     screenshot: [
       `${SITE}/ludo333-pakistan.webp`,
       `${SITE}/ludo333-apk.webp`,
@@ -127,9 +127,9 @@ export default function DownloadPage() {
       <section className="py-8 md:py-16 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            <span className="text-white">Official </span>
+            <span className="text-white">Download </span>
             <span className="text-[#FFC933]">Ludo333 APK</span>
-            <span className="text-white"> Download</span>
+            <span className="text-white"> Pakistan 2026</span>
           </h1>
           <h2 className="text-2xl md:text-3xl font-semibold text-gray-300 mb-6">
             Android Pakistan · Version V1.1.3 · 3.6/5 (356 votes)
@@ -138,7 +138,7 @@ export default function DownloadPage() {
             <Link href="/" className="text-accent hover:underline font-semibold">
               Ludo333
             </Link>{' '}
-            combines classic ludo boards with card tables, slots and mini-games in one Android APK tuned for Pakistani mobile wallets. Save the current official build from{' '}
+            combines Hot, Mini Games, Slot and Poker categories in one Android APK tuned for Pakistani mobile wallets. Save the current official build from{' '}
             <a href={SITE} className="text-accent hover:underline font-semibold">
               ludo333.org.pk
             </a>{' '}
@@ -284,8 +284,8 @@ export default function DownloadPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-secondary px-8 py-8 rounded-lg text-center">
             <div className="text-4xl mb-4">🎲</div>
-            <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">Ludo & Casual Tables</h3>
-            <p className="text-gray-300">Classic ludo rooms plus card and arcade titles inside one APK.</p>
+            <h3 className="text-xl font-semibold mb-3 text-[#FFC933]">Hot, Mini Games, Slot & Poker</h3>
+            <p className="text-gray-300">One lobby covers the current Ludo333 categories, jackpot display, and wallet tools.</p>
           </div>
 
           <div className="bg-secondary px-8 py-8 rounded-lg text-center">

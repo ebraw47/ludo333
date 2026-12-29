@@ -52,7 +52,7 @@ export default function AboutPage() {
         <div className="max-w-4xl mx-auto">
           {/* Hero Section */}
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">About Us</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">About the Ludo333 APK Guide</h1>
           </div>
           
           {/* Main Content */}
@@ -77,7 +77,7 @@ export default function AboutPage() {
               <div className="md:w-2/3 md:pl-4 lg:pl-6">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                    <a href="https://www.ludo333.org.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">ludo333.org.pk</a> is an independent guide site for the <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> Android APK used by Pakistani players. We publish download steps, JazzCash and EasyPaisa wallet guides, promo explainers and safety tips—not the app developer itself. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the official APK</a> when you are ready to install on your phone or emulator.
+                    <Link href="/" className="text-accent hover:underline font-semibold">ludo333.org.pk</Link> is an independent guide site for the <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> Android APK used by Pakistani players. We publish download steps, JazzCash and EasyPaisa wallet guides, promo explainers and safety tips—not the app developer itself. <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download the official APK</a> when you are ready to install on your phone or emulator.
                   </p>
                   <p className="text-lg text-gray-300 leading-relaxed">
                     Our pages focus on practical how-to content: verified download links, deposit and withdrawal walkthroughs, and responsible-play reminders because real-money balances can go down as well as up.

@@ -21,15 +21,19 @@ export default function ContactForm() {
   } = useForm<FormData>();
 
   const onSubmit = (data: FormData) => {
-    // In a real application, this would send the data to your server
-    console.log(data);
+    const body = [
+      `Name: ${data.name}`,
+      `Email: ${data.email}`,
+      '',
+      data.message,
+    ].join('\n');
+    window.location.href = `mailto:support@ludo333.org.pk?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`;
     setFormSubmitted(true);
     reset();
-    
-    // Reset form status after 5 seconds
+
     setTimeout(() => {
       setFormSubmitted(false);
-    }, 5000);
+    }, 8000);
   };
 
   return (
@@ -38,7 +42,7 @@ export default function ContactForm() {
       
       {formSubmitted ? (
         <div className="bg-green-900/50 border border-green-700 text-green-100 rounded-lg p-4 mb-6 text-center">
-          <p>Thank you for your message. We'll get back to you soon!</p>
+          <p>Your email app should open with this message. If it does not, write to support@ludo333.org.pk.</p>
         </div>
       ) : null}
       
@@ -50,7 +54,7 @@ export default function ContactForm() {
           <input
             id="name"
             type="text"
-            className={`w-full px-4 py-2 bg-primary-light border ${
+            className={`w-full px-4 py-2 bg-primary border ${
               errors.name ? 'border-red-500' : 'border-gray-700'
             } rounded-md text-white focus:outline-none focus:ring-2 focus:ring-accent`}
             placeholder="John Doe"
@@ -68,7 +72,7 @@ export default function ContactForm() {
           <input
             id="email"
             type="email"
-            className={`w-full px-4 py-2 bg-primary-light border ${
+            className={`w-full px-4 py-2 bg-primary border ${
               errors.email ? 'border-red-500' : 'border-gray-700'
             } rounded-md text-white focus:outline-none focus:ring-2 focus:ring-accent`}
             placeholder="john@example.com"
@@ -92,7 +96,7 @@ export default function ContactForm() {
           <input
             id="subject"
             type="text"
-            className={`w-full px-4 py-2 bg-primary-light border ${
+            className={`w-full px-4 py-2 bg-primary border ${
               errors.subject ? 'border-red-500' : 'border-gray-700'
             } rounded-md text-white focus:outline-none focus:ring-2 focus:ring-accent`}
             placeholder="How can we help?"
@@ -110,7 +114,7 @@ export default function ContactForm() {
           <textarea
             id="message"
             rows={5}
-            className={`w-full px-4 py-2 bg-primary-light border ${
+            className={`w-full px-4 py-2 bg-primary border ${
               errors.message ? 'border-red-500' : 'border-gray-700'
             } rounded-md text-white focus:outline-none focus:ring-2 focus:ring-accent`}
             placeholder="Your message here..."
@@ -130,9 +134,9 @@ export default function ContactForm() {
         <div className="flex justify-center">
           <button
             type="submit"
-            className="bg-accent hover:bg-accent-hover text-white font-medium py-2 px-6 rounded inline-flex items-center"
+            className="bg-accent hover:bg-accent/90 text-[#12153A] font-bold py-2 px-6 rounded-full inline-flex items-center"
           >
-            <span>Send Message</span>
+            <span>Open Email Draft</span>
             <svg className="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
             </svg>

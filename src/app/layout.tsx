@@ -83,9 +83,6 @@ export const metadata: Metadata = {
   verification: {
     google: "8a7c21f6e90a89ef",
   },
-  alternates: {
-    canonical: "https://ludo333.org.pk",
-  },
   openGraph: {
     title: "Ludo333 Game Pakistan v1.1.3 Free Download Official APK 2026",
     description:

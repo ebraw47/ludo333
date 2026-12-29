@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Disclaimer - Ludo333 | Legal Information',
-  description: 'Read the disclaimer for Ludo333. Important legal information about the use of this blog and third-party platforms.',
+  title: { absolute: 'Ludo333 Disclaimer' },
+  description: 'Read the Ludo333 guide disclaimer: independent informational content, real-money risk, and third-party app responsibility.',
   keywords: ['Ludo333 disclaimer', 'legal disclaimer', 'terms', 'conditions', 'gambling disclaimer'],
   openGraph: {
     title: 'Disclaimer - Ludo333',
@@ -33,7 +33,7 @@ export default function Disclaimer() {
         <div className="max-w-4xl mx-auto">
           {/* Hero Section */}
           <div className="text-center mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Disclaimer</h1>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6 text-white">Ludo333 Disclaimer</h1>
             <p className="text-lg text-gray-400">Please read this disclaimer carefully before using our website</p>
           </div>
           
@@ -58,7 +58,7 @@ export default function Disclaimer() {
               {/* Main Disclaimer Content */}
               <div className="space-y-6 text-gray-300">
                 <p className="text-lg leading-relaxed">
-                  The information provided on this blog (<a href="https://www.ludo333.org.pk" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.ludo333.org.pk</a>) about <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> is for <strong>general informational and entertainment purposes only</strong>. We do not host, promote, or encourage any form of gambling or betting activities.
+                  The information on <Link href="/" className="text-accent hover:underline font-semibold">ludo333.org.pk</Link> about <Link href="/" className="text-accent hover:underline font-semibold">Ludo333</Link> is for <strong>general informational purposes only</strong>. This website is an independent guide. It does not operate the Ludo333 app, hold player wallets, or process JazzCash or EasyPaisa payments.
                 </p>
 
                 <div className="bg-[#242B68] rounded-xl p-6 border border-accent">
@@ -66,7 +66,7 @@ export default function Disclaimer() {
                   <ul className="space-y-3 text-gray-300">
                     <li className="flex items-start">
                       <span className="text-accent mr-2 font-bold">•</span>
-                      <span>Ludo333 is a card game that may involve <strong>real money</strong> when played on certain platforms.</span>
+                      <span>Ludo333 is an Android gaming app with Hot, Mini Games, Slot and Poker categories and may involve <strong>real money</strong>.</span>
                     </li>
                     <li className="flex items-start">
                       <span className="text-accent mr-2 font-bold">•</span>

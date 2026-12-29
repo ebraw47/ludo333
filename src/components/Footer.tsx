@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <h2 className="text-xl font-bold text-accent mb-4">Ludo333</h2>
             <p className="text-sm text-gray-300 mb-4">
-              Ludo333 is a Pakistan-focused ludo and casual gaming APK with JazzCash & EasyPaisa wallet support. Play responsibly—winnings are never guaranteed.
+              Ludo333 is a Pakistan-focused Android gaming APK with Hot, Mini Games, Slot and Poker categories plus JazzCash and EasyPaisa wallet support. Play responsibly—winnings are never guaranteed.
             </p>
             <div className="flex space-x-4">
               <a
@@ -37,6 +37,16 @@ export default function Footer() {
               <li>
                 <Link href="/download-ludo333" className="text-gray-300 hover:text-accent transition-colors">
                   Download
+                </Link>
+              </li>
+              <li>
+                <Link href="/ludo333-register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register
+                </Link>
+              </li>
+              <li>
+                <Link href="/ludo333-login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login
                 </Link>
               </li>
               <li>
@@ -76,8 +86,18 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/ludo333-register" className="text-gray-300 hover:text-accent transition-colors">
+                  Register Guide
+                </Link>
+              </li>
+              <li>
+                <Link href="/ludo333-login" className="text-gray-300 hover:text-accent transition-colors">
+                  Login Guide
+                </Link>
+              </li>
+              <li>
                 <Link href="/blog/ludo333-registration-login-guide" className="text-gray-300 hover:text-accent transition-colors">
-                  Account & Login
+                  Account Security
                 </Link>
               </li>
               <li>
